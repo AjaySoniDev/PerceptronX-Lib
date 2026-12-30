@@ -1,10 +1,7 @@
 import numpy as np
 import pandas as pd
-import warnings
 import time
 from colorama import Fore
-from sklearn.preprocessing import StandardScaler,MinMaxScaler
-from sklearn.model_selection import train_test_split
 from sklearn.metrics import root_mean_squared_log_error,root_mean_squared_error,mean_squared_error,accuracy_score,precision_score,recall_score,f1_score
 
 class Perceptron():
